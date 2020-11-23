@@ -1,7 +1,7 @@
 | Feature | WowOpenBox | Joe MultiBoxer (jmb) | Wow Switcher | Hardware Boxing | ISBoxer |
 | ------- | ---------- | ---------------------| -------------| ----------------| --------|
 | Allowed by Blizzard  |  ✅ Verifyable | Possibly | Possibly | Unknown | ❌ banned! |
-| Open source   | ✅ | ❌ | ❌ | ❌ | ❌ |
-| Free | ✅ | ❌ | ❌ | ❌ | ❌ |
-| Can be extended | ✅ | ❌ | ❌ | ❌ | ❌ |
-| Community input on features | ✅ | ❌ | ❌ | ❌ | ❌ |
+| Open source   | ✅ | ❌ | ❌ | n/a | ❌ |
+| Free | ✅ | ❌ | ❌ | hardware cost | ❌ |
+| Can be extended | ✅ | ❌ | ❌ | possibly | ❌ |
+| Community input on features | ✅ | ❌ | ❌ | n/a | ❌ |
