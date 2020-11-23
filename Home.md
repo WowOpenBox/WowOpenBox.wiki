@@ -1,4 +1,4 @@
 Welcome to the WowOpenBox wiki!
 
-* (FAQ)
+* [FAQ]
 * Comparison with other solutions
