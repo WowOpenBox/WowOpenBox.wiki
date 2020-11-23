@@ -2,6 +2,7 @@
 | ------- | ---------- | ---------------------| -------------| -----------|-----------------| --------|
 | Allowed by Blizzard  |  ✅ Verifyable | Possibly | Possibly | ✅ probably (microsoft)| Unknown | ❌ banned! |
 | Specifically tuned for World of Warcraft |  ✅ Yes | Mostly |  ✅ Yes | ❌ | ❌ | Yes|
+| Windows 10 |  ✅ Yes | ✅ Yes |  ✅ Yes | ✅ Yes | ✅ Yes | ✅ Yes |
 | Released | Second | Third |  ✅ First | preexisting|  n/a | before changes |
 | Open source   | ✅ | ❌ | ❌ | ✅| n/a | ❌ |
 | Free | ✅ | ❌ | ❌ | ✅| hardware cost | ❌ |
