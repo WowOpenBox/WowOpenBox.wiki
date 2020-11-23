@@ -6,6 +6,6 @@
 | Open source   | ✅ | ❌ | ❌ | ✅| n/a | ❌ |
 | Free | ✅ | ❌ | ❌ | ✅| hardware cost | ❌ |
 | Can be extended | ✅ | ❌ plugins but base is proprietary | ❌ | Maybe | possibly | ❌ |
-| Community input on features | ✅ | ❌ | ❌ | Not wow specific | n/a | ❌ |
+| Community input on features | ✅ | ? | ? | Not wow specific | n/a | ❌ |
 | Programming/extensibility language | Tcl/Tk open source standard| Proprietary invented/need to learn | ❌| C++ | n/a | ❌ |
 | Paid "support" and long winded videos| ❌ |  probably coming soon  | ❌ | no | n/a|  ✅|
