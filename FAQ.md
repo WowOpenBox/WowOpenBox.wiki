@@ -7,4 +7,8 @@ Blizzard changed the rules to eliminate bad actors in mutiboxing making it hard 
 ## Compare WowOpenBox with other solution
 
 See [comparison](compare) page.
- 
+
+## I get `Access is denied` trying to capture my wow window
+
+Make sure you exit the battle.net app fully and restart it not as Admin
+If you are still having problems, come on [discord](https://discord.gg/SMGvEeb)
