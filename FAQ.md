@@ -8,6 +8,24 @@ Blizzard changed the rules to eliminate bad actors in mutiboxing making it hard 
 
 See [comparison](compare) page.
 
+## Is Multiboxing bannable/reportable in World of Warcraft?
+
+**No** it is not. Source: https://us.battle.net/support/en/article/24258
+
+## Didn't something change about Multiboxing in World of Warcraft in November 2020?
+
+*Yes* Blizzard said you can't use software broadcasting anymore (send actions to more than 1 wow at a time)
+
+## Is Wow Open Box compliant with the new rules?
+
+Yes, that is the exact goal, to have something verifiably compliant. WOB doesn't send anything to the game, it just helps windows and focus management and let you swap windows/change focus/set mouse follow focus mode, and all the cool features....
+
+## Are WoW addons doing Follow me etc against the rules? Can I be banned because I use Wow addons?
+
+Addons like https://github.com/mooreatv/MAMA-multiboxing are using the LUA sandboxed API provided by the game and thus can only do what that API allows. If Blizzard doesn't like some features they usually get rid of the feature (protect it) not ban the players.
+
+Note that your individual behavior (disrupting or abusing the game) can get you banned, don't hide behind addons.
+
 ## I get `Access is denied` trying to capture my wow window
 
 Make sure you exit the battle.net app fully and restart it not as Admin
