@@ -1,32 +1,32 @@
 # Frequently Asked Questions (and their answer!)
 
-## Why WowOpenBox?
+### Why WowOpenBox?
 
 Blizzard changed the rules to eliminate bad actors in mutiboxing making it hard to play my hobby (while leaving bots and farmers rampant!). I used to use ISBoxer (though not the abusive features like timers or doing more than one action per key press unlike most "pro" setup) but with the new rules I decided enough is enough and we need the best possible software to be open instead of a clunky proprietary mess with poor customer support, at the mercy of one person's whim (or a bus hit).
 
-## Compare WowOpenBox with other solution
+### Compare WowOpenBox with other solution
 
 See [comparison](compare) page.
 
-## Is Multiboxing bannable/reportable in World of Warcraft?
+### Is Multiboxing bannable/reportable in World of Warcraft?
 
 **No** it is not. Source: https://us.battle.net/support/en/article/24258
 
-## Didn't something change about Multiboxing in World of Warcraft in November 2020?
+### Didn't something change about Multiboxing in World of Warcraft in November 2020?
 
 *Yes* Blizzard said you can't use software broadcasting anymore (send actions to more than 1 wow at a time)
 
-## Is Wow Open Box compliant with the new rules?
+### Is Wow Open Box compliant with the new rules?
 
 Yes, that is the exact goal, to have something verifiably compliant. WOB doesn't send anything to the game, it just helps windows and focus management and let you swap windows/change focus/set mouse follow focus mode, and all the cool features....
 
-## Are WoW addons doing Follow me etc against the rules? Can I be banned because I use Wow addons?
+### Are WoW addons doing Follow me etc against the rules? Can I be banned because I use Wow addons?
 
 Addons like https://github.com/mooreatv/MAMA-multiboxing are using the LUA sandboxed API provided by the game and thus can only do what that API allows. If Blizzard doesn't like some features they usually get rid of the feature (protect it) not ban the players.
 
 Note that your individual behavior (disrupting or abusing the game) can get you banned, don't hide behind addons.
 
-## I get `Access is denied` trying to capture my wow window
+### I get `Access is denied` trying to capture my wow window
 
 Make sure you exit the battle.net app fully and restart it not as Admin
 If you are still having problems, come on [discord](https://discord.gg/SMGvEeb)
