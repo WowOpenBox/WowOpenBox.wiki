@@ -5,6 +5,7 @@
 | Windows 10 |  ✅ Yes | ✅ Yes |  ✅ Yes | ✅ Yes | ✅ Yes | ✅ Yes |
 | Runs as normal app| ✅ Yes| ❌ No, requires admin (danger!) | ? | ✅ Yes | ✅ Yes| ❌ No
 | Fully dynamic (can change all settings or even reload/update the code any time) | ✅ Yes| ❌ Not even settings | ? | No | n/a | Partially
+| Window Layout dynamic wizard| ✅  | ❌ no | ❌ | ? | ❌|  Not dynamic|
 | Released | Second | Third |  ✅ First | preexisting|  n/a | before changes |
 | Open source   | ✅ | ❌ | ❌ | ✅| n/a | ❌ |
 | Free | ✅ | ❌ | ❌ | ✅| hardware cost | ❌ |
