@@ -54,3 +54,5 @@ Yes, click "Overlay Config" for a UI to configure these settings (since [Release
 You can have multiple bnet app open, and launch from any number, without having to retype your password, then capture the windows with WOB
 
 ![Battle.net Application Settings](https://user-images.githubusercontent.com/46745059/103160210-d9312b00-4786-11eb-9cc7-869f5df851c9.png)
+
+make sure that last checkbox ^ is checked so you can have more than 1 open at a time
