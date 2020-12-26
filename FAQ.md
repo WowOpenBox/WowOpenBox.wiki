@@ -37,6 +37,10 @@ You need to make sure your window is set to "Fullscreen (Windowed)" before captu
 
 ![Wow Graphic Setting](https://user-images.githubusercontent.com/46745059/103143565-69129e80-46cd-11eb-8fb3-6cf4f4602e15.png)
 
+And window size is set to Default
+
+![Wow Graphic Setting - window size](https://user-images.githubusercontent.com/46745059/103143637-2d78d400-46cf-11eb-9f1a-a977b4ca0902.png)
+
 Likewise confirm you do not have command line option set to -windowed in bnet game settings (uncheck "Additional command line arguments")
 
 ![Battle.net game settings](https://user-images.githubusercontent.com/46745059/103143590-3a48f800-46ce-11eb-9758-4c3150378d75.png)
