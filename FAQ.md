@@ -30,3 +30,9 @@ Note that your individual behavior (disrupting or abusing the game) can get you 
 
 Make sure you exit the battle.net app fully and restart it not as Admin
 If you are still having problems, come on [discord](https://discord.gg/SMGvEeb)
+
+### When I swap windows my smaller window stay pixelated/low resolution
+
+You need to make sure your window is set to "Fullscreen (Windowed)" before capturing it (best way is to launch with bnet app, set that as below, and exit to save it)
+
+![Wow Graphic Setting](https://user-images.githubusercontent.com/46745059/103143565-69129e80-46cd-11eb-8fb3-6cf4f4602e15.png)
