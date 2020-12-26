@@ -48,3 +48,9 @@ Likewise confirm you do not have command line option set to -windowed in bnet ga
 ### Can I change the overlay color, position, transparency?
 
 Yes, click "Overlay Config" for a UI to configure these settings (since [Release 1.15.3](https://github.com/WowOpenBox/WowOpenBox/releases/tag/1.15.3))
+
+### My account are on multiple battle.net, how am I suppose to launch my WoW windows?
+
+You can have multiple bnet app open, and launch from any number, without having to retype your password, then capture the windows with WOB
+
+![Battle.net Application Settings](https://user-images.githubusercontent.com/46745059/103160210-d9312b00-4786-11eb-9cc7-869f5df851c9.png)
