@@ -44,3 +44,7 @@ And window size is set to Default
 Likewise confirm you do not have command line option set to -windowed in bnet game settings (uncheck "Additional command line arguments")
 
 ![Battle.net game settings](https://user-images.githubusercontent.com/46745059/103143590-3a48f800-46ce-11eb-9758-4c3150378d75.png)
+
+### Can I change the overlay color, position, transparency?
+
+Yes, it's in the settings, see https://github.com/WowOpenBox/WowOpenBox/releases/tag/1.15.1 for details
