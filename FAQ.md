@@ -47,4 +47,4 @@ Likewise confirm you do not have command line option set to -windowed in bnet ga
 
 ### Can I change the overlay color, position, transparency?
 
-Yes, it's in the settings, see [Release notes for 1.15.2](https://github.com/WowOpenBox/WowOpenBox/releases/tag/1.15.2) for details
+Yes, click "Overlay Config" for a UI to configure these settings (since [Release 1.15.3](https://github.com/WowOpenBox/WowOpenBox/releases/tag/1.15.3))
