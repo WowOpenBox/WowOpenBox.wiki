@@ -67,4 +67,5 @@ As time permits we'll try to add a UI for setting the hotkeys by simply pressing
 
 ### I get an error that the hotkey is already taken
 
-Check you don't have programs running that registered the hotkey, for instance AMD Radeon Software is know to take very basic hotkeys like `Ctrl-Shift-C` that WOB/OMB uses by default.
+Check you don't have programs running that registered the hotkey, for instance AMD Radeon Software is know to take very basic hotkeys like `Ctrl-Shift-C` that WOB/OMB uses by default, you can turn that off in its settings.
+
