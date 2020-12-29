@@ -64,3 +64,7 @@ So for instance on a French keyboard, you can't use `Ctrl-Shift-&` (the top left
 You can get key codes on https://docs.microsoft.com/en-us/windows/win32/inputdev/virtual-key-codes
 
 As time permits we'll try to add a UI for setting the hotkeys by simply pressing them (contributions welcome!).
+
+### I get an error that the hotkey is already taken
+
+Check you don't have programs running that registered the hotkey, for instance AMD Radeon Software is know to take very basic hotkeys like `Ctrl-Shift-C` that WOB/OMB uses by default.
