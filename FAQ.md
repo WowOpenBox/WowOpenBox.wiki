@@ -26,10 +26,14 @@ Addons like https://github.com/mooreatv/MAMA-multiboxing are using the LUA sandb
 
 Note that your individual behavior (disrupting or abusing the game) can get you banned, don't hide behind addons.
 
-### I get `Access is denied` trying to capture my wow window
+### I get `Access is denied` trying to capture my World of Warcraft window
 
 Make sure you exit the battle.net app fully and restart it not as Admin
 If you are still having problems, come on [discord](https://discord.gg/SMGvEeb)
+
+### I get access denied when trying to capture my SWTOR window
+
+SWTOR itself runs as admin, so you need to right click "Run as admin" the OpenMultiBoxing.exe
 
 ### When I swap windows my smaller window stay pixelated/low resolution
 
