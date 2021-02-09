@@ -1,9 +1,10 @@
 | Feature | [WowOpenBox](https://www.wowopenbox.org/)| Joe MultiBoxer (jmb) | Wow Switcher | FancyZones | Hardware Boxing | ISBoxer |
 | ------- | ---------- | ---------------------| -------------| -----------|-----------------| --------|
-| Allowed by Blizzard  |  ✅ Verifiable | Possibly but already crossing lines with input hooks / RR | Possibly | ✅ probably (microsoft)| Unknown | ❌ banned! |
+| Allowed by Blizzard  |  ✅ Verifiable | Possibly but already crossing lines with input hooks | Possibly | ✅ probably (microsoft)| Unknown | ❌ banned! |
 | Specifically tuned for World of Warcraft |  ✅ Yes | Mostly |  ✅ Yes | ❌ | ❌ | Yes|
 | Windows 10 |  ✅ Yes | ✅ Yes |  ✅ Yes | ✅ Yes | ✅ Yes | ✅ Yes |
 | Runs as normal app| ✅ Yes| ❌ No, requires admin (danger!) | ? | ✅ Yes | ✅ Yes| ❌ No
+| Round Robin switch focus | ✅ Separate, if you feel it's not a safe feature | ✅ | ? | ❌ No | N/A | Yes
 | Fully dynamic (can change all settings or even reload/update the code any time) | ✅ Yes| ❌ Not even settings | ? | No | n/a | Partially
 | Window Layout dynamic wizard| ✅  | ❌ no | ❌ | ? | ❌|  Not dynamic|
 | Released | Second | Third |  ✅ First | preexisting|  n/a | before changes |
