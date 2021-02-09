@@ -14,3 +14,5 @@
 | Community input on features | ✅ | ? | ? | Not wow specific | n/a | ❌ |
 | Programming/extensibility language | Tcl/Tk open source standard| Proprietary invented/need to learn | ❌| C++ | n/a | ❌ |
 | Paid "support" and long winded videos| ❌ |  probably coming soon  | ❌ | no | n/a|  ✅|
+
+See also https://github.com/Furyswipesvg/Furyswipes_5mmb_Shadowlands for another free and Tcl based alternative, I believe it actually got updated before Wow switcher and WOB but I wasn't aware of it until recently. It doesn't have the WindowsLayout GUI WOB has but does have in game macros and tries to get you up and running with multiboxing fast!
