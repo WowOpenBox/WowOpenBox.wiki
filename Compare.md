@@ -1,4 +1,4 @@
-| Feature | [WowOpenBox](https://www.wowopenbox.org/)| Joe MultiBoxer (jmb) | Wow Switcher | FancyZones | Hardware Boxing | ISBoxer |
+| Feature | [WowOpenBox](https://wowopenbox.org/) [OpenMultiBoxing](https://openmultiboxing.org) | Joe MultiBoxer (jmb) | Wow Switcher | FancyZones | Hardware Boxing | ISBoxer |
 | ------- | ---------- | ---------------------| -------------| -----------|-----------------| --------|
 | Allowed by Blizzard  |  ✅ Verifiable | Possibly but already crossing lines with input hooks | Possibly | ✅ probably (microsoft)| Unknown | ❌ banned! |
 | Specifically tuned for World of Warcraft |  ✅ Yes | Mostly |  ✅ Yes | ❌ | ❌ | Yes|
