@@ -87,4 +87,5 @@ By default WOB only puts sample hotkeys using F1-F10 for focus and swap of indiv
 	hk11,swap	another-key-sequence
 ```
 etc for 12, 13... as you see fit
+(note that the settings are sorted alphabetically so settings for window 10 is between 1 and 2, not after hk9 as you might expect when searching in the file)
 
