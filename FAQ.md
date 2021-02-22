@@ -65,7 +65,7 @@ make sure that last checkbox ^ is checked so you can have more than 1 open at a 
 
 So for instance on a French keyboard, you can't use `Ctrl-Shift-&` (the top left key) you have to use the key code instead so `Ctrl-Shift-0x31`
 
-You can get key codes on https://docs.microsoft.com/en-us/windows/win32/inputdev/virtual-key-codes
+Check first if the [key has a name below](https://github.com/WowOpenBox/WowOpenBox/wiki/FAQ#what-special-key-names-can-i-use-in-the-round-robin-key-list) and use that, otherwise you can get key codes on https://docs.microsoft.com/en-us/windows/win32/inputdev/virtual-key-codes
 
 As time permits we'll try to add a UI for setting the hotkeys by simply pressing them (contributions welcome!).
 
