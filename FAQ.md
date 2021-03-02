@@ -89,3 +89,8 @@ By default WOB only puts sample hotkeys using F1-F10 for focus and swap of indiv
 etc for 12, 13... as you see fit
 (note that the settings are sorted alphabetically so settings for window 10 is between 1 and 2, not after hk9 as you might expect when searching in the file)
 
+### My games are lagging
+
+Make sure you check and set a maximum FPS for each of your game windows (if you are playing Wow, best to launch a single wow, make all the settings and exit so it saves to `config.wtf` that will then be used by all your windows)
+
+For fastest switch you would use same value for max foreground and max background fps; with your graphic settings low enough that you reach that target fps on all windows at all/most times. In particular check you don't have expensive Anti Aliasing set nor a rendering scale above 100, no MSAA etc in Advanced settings. Also try both DX11 or DX12 depending on your machine one may be smoother than the other. Check under performance monitor that you never hit 100% on any of GPU, CPU, Memory or it will lag.
