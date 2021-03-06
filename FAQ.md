@@ -96,3 +96,7 @@ Make sure you check and set a maximum FPS for each of your game windows (if you 
 For fastest switch you would use same value for max foreground and max background fps; with your graphic settings low enough that you reach that target fps on all windows at all/most times. In particular check you don't have expensive Anti Aliasing set nor a rendering scale above 100%, no MSAA etc in Advanced settings. Also try both DX11 or DX12 depending on your machine one may be smoother than the other. Check under performance monitor that you never hit 100% on any of GPU, CPU, Memory or it will lag.
 
 ![](https://user-images.githubusercontent.com/46745059/109690460-38bb0680-7b3b-11eb-8f96-31a4dea1fe70.png)
+
+### Are there videos?
+
+Yes: https://youtu.be/s4sCBdkXqUk
