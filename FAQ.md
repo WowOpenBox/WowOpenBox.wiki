@@ -99,6 +99,4 @@ For fastest switch you would use same value for max foreground and max backgroun
 
 ### Are there videos?
 
-<html><iframe width="560" height="315" src="https://www.youtube.com/embed/s4sCBdkXqUk" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></html>
-
 Yes: https://youtu.be/s4sCBdkXqUk
