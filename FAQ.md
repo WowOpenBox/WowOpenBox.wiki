@@ -99,4 +99,10 @@ For fastest switch you would use same value for max foreground and max backgroun
 
 ### Are there videos?
 
-Yes: https://youtu.be/s4sCBdkXqUk
+Yes: 
+
+Tutorial/demo by the main author https://youtu.be/s4sCBdkXqUk
+
+Confessor's custom classic instance run setup:  https://youtu.be/InHlFNRqTBc
+
+Furyswipes' comparison and ShadowLand Mythic boss downing: https://youtu.be/pwnpqsBt8rU?t=492
