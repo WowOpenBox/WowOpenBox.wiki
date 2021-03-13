@@ -8,6 +8,12 @@ Blizzard changed the rules to eliminate bad actors in mutiboxing making it hard 
 
 See [comparison](compare) page.
 
+### I heard WOB is safer than JMB, how so?
+
+WOB is safer because it doesn’t require running as admin, doesn’t launch the games, doesn’t intercept their 3d output, doesn’t have input hooks, doesn’t phone home, is unrelated to innerspace, doesn’t force you to type your game password while it’s watching.
+
+The chain  Keyboard->OS->Game->OS->Display is never touched in any way by WOB/OMB, your keys go directly to the game, the game 3d goes directly to your screen; Unlike the competition, WOB never intercepts or manipulate anything meant for the Game - it just positions Windows and let you select which gets the input.
+
 ### Is Multiboxing bannable/reportable in World of Warcraft?
 
 **No** it is not. Source: https://us.battle.net/support/en/article/24258
