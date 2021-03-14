@@ -67,6 +67,12 @@ You can have multiple bnet apps open, and launch from any number, without having
 
 make sure that last checkbox ^ is checked so you can have more than 1 open at a time
 
+### I don't want to use bnet, I want all my wow windows started right away
+
+Download https://github.com/WowOpenBox/WowOpenBox/blob/main/launchwow.bat and edit for your number of windows, wow path, classic vs retail etc (you can make multiple copies for different setup)
+
+Then double-click to launch and use and hold the WOB Capture hotkey to place all you windows at once: `Ctrl-Shift-C` by default
+
 ### The hotkey doesn't work. I have an international keyboard
 
 So for instance on a French keyboard, you can't use `Ctrl-Shift-&` (the top left key) you have to use the key code instead so `Ctrl-Shift-0x31`
