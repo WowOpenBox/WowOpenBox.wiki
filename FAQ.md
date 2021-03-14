@@ -71,6 +71,8 @@ make sure that last checkbox ^ is checked so you can have more than 1 open at a 
 
 Download https://github.com/WowOpenBox/WowOpenBox/blob/main/launchwow.bat and edit for your number of windows, wow path, classic vs retail etc (you can make multiple copies for different setup)
 
+The first time this will copy your WTF\Config.wtf into Config-WOB1.wtf, Config-WOB2.wtf... so you can save individual settings per window (including save account email and license id).
+
 Then double-click to launch and use and hold the WOB Capture hotkey to place all you windows at once: `Ctrl-Shift-C` by default
 
 ### The hotkey doesn't work. I have an international keyboard
