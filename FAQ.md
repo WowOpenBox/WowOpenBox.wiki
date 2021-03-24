@@ -51,9 +51,7 @@ And window size is set to Default
 
 ![Wow Graphic Setting - window size](https://user-images.githubusercontent.com/46745059/103143637-2d78d400-46cf-11eb-9f1a-a977b4ca0902.png)
 
-Likewise confirm you do not have command line option set to -windowed in bnet game settings (uncheck "Additional command line arguments")
-
-![Battle.net game settings](https://user-images.githubusercontent.com/46745059/103143590-3a48f800-46ce-11eb-9758-4c3150378d75.png)
+Or you can be in windowed mode but the size shown must be the right one (shown in WOB) and the **render scale must be `100%`**
 
 ### Can I change the overlay color, position, transparency?
 
