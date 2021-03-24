@@ -43,7 +43,7 @@ SWTOR itself runs as admin, so you need to right click "Run as admin" the OpenMu
 
 ### When I swap windows my smaller window stay pixelated/low resolution
 
-You need to make sure your window is set to "Fullscreen (Windowed)" before capturing it (best way is to launch with bnet app, set that as below, and exit to save it)
+You can either make sure your window is set to "Fullscreen (Windowed)" before capturing it (best way is to launch with bnet app, set that as below, and exit to save it)
 
 ![Wow Graphic Setting](https://user-images.githubusercontent.com/46745059/103143565-69129e80-46cd-11eb-8fb3-6cf4f4602e15.png)
 
