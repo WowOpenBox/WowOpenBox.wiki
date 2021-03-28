@@ -77,6 +77,18 @@ Make sure this box is checked:
 
 ![Remember Account Setting](https://user-images.githubusercontent.com/46745059/111082189-34d89e00-84c4-11eb-973a-93f9aa21c230.png)
 
+### I want to change a hotkey or remove one completely
+
+That's the one thing that there isn't yet a UI for and also may require to exit and restart WOB after editing the settings (but you can exit WOB at anytime and it just resumes where you left of, never a need to restart the games).
+
+Click `Edit Settings` and search for the `hk,...` entries
+
+For instance the line that says
+```
+	hk3,swap	Ctrl-Shift-F3
+```
+is to swap the window #3 to the main area (window 1 initial position). Change to anything you like. Use `""` (empty string) to disable the hotkey entirely.
+
 ### The hotkey doesn't work. I have an international keyboard
 
 So for instance on a French keyboard, you can't use `Ctrl-Shift-&` (the top left key) you have to use the key code instead so `Ctrl-Shift-0x31`
