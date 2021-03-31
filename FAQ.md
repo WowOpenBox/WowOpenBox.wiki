@@ -26,6 +26,8 @@ The chain  Keyboard->OS->Game->OS->Display is never touched in any way by WOB/OM
 
 Yes, that is the exact goal, to have something verifiably compliant. WOB doesn't send anything to the game, it just helps windows and focus management and let you swap windows/change focus/set mouse follow focus mode, and all the cool features....
 
+Note that your individual behavior (disrupting or abusing the game) can get you banned, don't hide behind software or addons, they aren't a shield.
+
 ### Are WoW addons doing Follow me etc against the rules? Can I be banned because I use Wow addons?
 
 Addons like https://github.com/mooreatv/MAMA-multiboxing are using the LUA sandboxed API provided by the game and thus can only do what that API allows. If Blizzard doesn't like some features they usually get rid of the feature (protect it) not ban the players.
