@@ -20,7 +20,7 @@ La chaîne Keyboard-> OS-> Game-> OS-> Display n'est en aucun cas touchée par W
 
 ### Quelque chose n'a-t-il pas changé à propos du multiboxing dans World of Warcraft en novembre 2020?
 
-**Oui** Blizzard a dit que vous ne pouvez plus utiliser la diffusion de logiciels (envoyer des actions à plus d'un wow à la fois)
+**Oui** Blizzard a dit que vous ne pouvez plus utiliser les logiciels qui envoient des touches (envoyer des actions à plus d'un wow à la fois)
 
 ### Est-ce que Wow Open Box est conforme aux nouvelles règles?
 
