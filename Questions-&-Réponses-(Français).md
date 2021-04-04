@@ -37,7 +37,7 @@ Notez que votre comportement individuel (perturber ou abuser du jeu) peut vous f
 ### J'obtiens "Accès refusé" en essayant de capturer ma fenêtre World of Warcraft
 
 Assurez-vous de quitter complètement l'application battle.net et de ne pas la redémarrer en tant qu'administrateur
-Si vous rencontrez toujours des problèmes, allez sur [discord] (https://discord.gg/SMGvEeb)
+Si vous rencontrez toujours des problèmes, allez sur [discord](https://discord.gg/SMGvEeb)
 
 ### J'obtiens l'accès refusé en essayant de capturer ma fenêtre SWTOR
 
@@ -47,29 +47,29 @@ SWTOR lui-même fonctionne en tant qu'administrateur, vous devez donc cliquer av
 
 Vous pouvez soit vous assurer que votre fenêtre est définie sur "Plein écran (fenêtré)" avant de la capturer (le meilleur moyen est de la lancer avec l'application bnet, de la définir comme ci-dessous et de quitter pour l'enregistrer)
 
-! [Paramètres graphiques Wow] (https://user-images.githubusercontent.com/46745059/103143565-69129e80-46cd-11eb-8fb3-6cf4f4602e15.png)
+![Paramètres graphiques Wow](https://user-images.githubusercontent.com/46745059/103143565-69129e80-46cd-11eb-8fb3-6cf4f4602e15.png)
 
 Et la taille de la fenêtre est définie sur Par défaut
 
-! [Paramètres graphiques Wow - taille de la fenêtre] (https://user-images.githubusercontent.com/46745059/103143637-2d78d400-46cf-11eb-9f1a-a977b4ca0902.png)
+![Paramètres graphiques Wow - taille de la fenêtre](https://user-images.githubusercontent.com/46745059/103143637-2d78d400-46cf-11eb-9f1a-a977b4ca0902.png)
 
-Ou vous pouvez être en mode fenêtré mais la taille affichée doit être la bonne (indiquée en WOB) et ** l'échelle de rendu doit être `` 100% '' **
+Ou vous pouvez être en mode fenêtré mais la taille affichée doit être la bonne (indiquée en WOB) et **l'échelle de rendu doit être `100%`**
 
 ### Puis-je changer la couleur, la position et la transparence de la superposition?
 
-Oui, cliquez sur "Overlay Config" pour une interface utilisateur afin de configurer ces paramètres (depuis la [version 1.15.3] (https://github.com/WowOpenBox/WowOpenBox/releases/tag/1.15.3))
+Oui, cliquez sur "Overlay Config" pour une interface utilisateur afin de configurer ces paramètres
 
 ### Mes comptes sont sur plusieurs battle.net, comment puis-je lancer mes fenêtres WoW?
 
 Vous pouvez ouvrir plusieurs applications bnet et les lancer à partir de n'importe quel numéro, sans avoir à retaper votre mot de passe, puis capturer les fenêtres avec WOB
 
-! [Paramètres de l'application Battle.net] (https://user-images.githubusercontent.com/46745059/103160210-d9312b00-4786-11eb-9cc7-869f5df851c9.png)
+![Paramètres de l'application Battle.net](https://user-images.githubusercontent.com/46745059/103160210-d9312b00-4786-11eb-9cc7-869f5df851c9.png)
 
 assurez-vous que la dernière case à cocher ^ est cochée afin que vous puissiez en avoir plus d'une ouverte à la fois
 
 ### Je ne veux pas utiliser bnet, je veux que toutes mes fenêtres wow démarrent tout de suite
 
-Téléchargez https://github.com/WowOpenBox/WowOpenBox/blob/main/launchwow.bat et modifiez le nombre de fenêtres, le chemin wow, le classique vs le commerce de détail, etc. (vous pouvez faire plusieurs copies pour une configuration différente)
+Téléchargez https://github.com/WowOpenBox/WowOpenBox/blob/main/launchwow.bat et modifiez le nombre de fenêtres, le chemin wow, le classic ou le retail, etc. (vous pouvez faire plusieurs copies pour une configuration différente)
 
 Puis double-cliquez pour lancer et utiliser et maintenir la touche de raccourci WOB Capture pour placer toutes vos fenêtres à la fois: `Ctrl-Shift-C` par défaut
 
@@ -77,5 +77,8 @@ La première fois, cela copiera votre WTF \ Config.wtf dans Config-WOB1.wtf, Con
 
 Assurez-vous que cette case est cochée:
 
-! [Mémoriser les paramètres du compte] (https://user-images.githubusercontent.com/46745059/111082189-34d89e00-84c4-11eb-973a-93f9aa21c230.png)
+![Mémoriser les paramètres du compte](https://user-images.githubusercontent.com/46745059/111082189-34d89e00-84c4-11eb-973a-93f9aa21c230.png)
 
+### D'autres questions?
+
+Voire aussi le [FAQ](FAQ) anglais.
