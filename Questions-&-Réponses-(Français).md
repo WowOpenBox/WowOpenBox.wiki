@@ -4,10 +4,6 @@
 
 Blizzard a changé les règles pour éliminer les mauvais acteurs du mutiboxing, ce qui rend difficile de jouer mon passe-temps (tout en laissant les robots et les farmers endémiques!). J'avais l'habitude d'utiliser ISBoxer (mais pas ce que je considérais comme les fonctionnalités d'automatisation comme les minuteries ou faire plus d'une action par pression de touche contrairement à la plupart des configurations "pro") mais avec les nouvelles règles, j'ai décidé que cela suffisait et nous avons besoin du meilleur logiciel possible pour être ouvert et qu'une certaine concurrence ne peut qu'améliorer l'espace.
 
-### Comparez WowOpenBox avec une autre solution
-
-Voir la page [comparaison] (comparaison).
-
 ### J'ai entendu dire que WOB est plus sûr que JMB, comment ça?
 
 WOB est plus sûr car il ne nécessite pas d'être exécuté en tant qu'administrateur, ne lance pas les jeux, n'intercepte pas leur sortie 3D, n'a pas de hook d'entrée souris/clavier, ne contacte pas de serveur de licence, n'est pas lié à innerspace, ne vous force pas a taper votre mot de passe de jeu pendant qu'il regarde.
@@ -28,11 +24,16 @@ Oui, c'est le but exact, avoir quelque chose de conforme de manière vérifiable
 
 Notez que votre comportement individuel (perturber ou abuser du jeu) peut vous faire bannir, ne vous cachez pas derrière des logiciels ou des addons, ils ne sont pas un bouclier.
 
-### Les addons WoW font-ils Suivez-moi, etc. contre les règles? Puis-je être banni parce que j'utilise des addons Wow?
+### Les addons WoW comme `followme`, etc. sont t ils contre les règles? Puis-je être banni parce que j'utilise des addons Wow?
 
 Des addons tels que https://github.com/mooreatv/MAMA-multiboxing utilisent l'API sandbox LUA fournie par le jeu et ne peuvent donc faire que ce que cette API permet. Si Blizzard n'aime pas certaines fonctionnalités, ils se débarrassent généralement de la fonctionnalité (la protègent) et n'interdisent pas les joueurs.
 
 Notez que votre comportement individuel (perturber ou abuser du jeu) peut vous faire bannir, ne vous cachez pas derrière des addons.
+
+
+### Comparez WowOpenBox avec une autre solution
+
+Voir la page [comparaison](comparaison).
 
 ### J'obtiens "Accès refusé" en essayant de capturer ma fenêtre World of Warcraft
 
