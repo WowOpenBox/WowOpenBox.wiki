@@ -16,11 +16,11 @@ La chaîne Keyboard-> OS-> Game-> OS-> Display n'est en aucun cas touchée par W
 
 ### Le multiboxing est-il bannable / reportable dans World of Warcraft?
 
-** Non ** ce n'est pas le cas. Source: https://us.battle.net/support/en/article/24258
+**Non** ce n'est pas le cas. Source: https://us.battle.net/support/en/article/24258
 
 ### Quelque chose n'a-t-il pas changé à propos du multiboxing dans World of Warcraft en novembre 2020?
 
-* Oui * Blizzard a dit que vous ne pouvez plus utiliser la diffusion de logiciels (envoyer des actions à plus d'un wow à la fois)
+**Oui** Blizzard a dit que vous ne pouvez plus utiliser la diffusion de logiciels (envoyer des actions à plus d'un wow à la fois)
 
 ### Est-ce que Wow Open Box est conforme aux nouvelles règles?
 
