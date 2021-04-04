@@ -1,5 +1,7 @@
 # Frequently Asked Questions (and their answer!)
 
+[Version Française](https://github.com/WowOpenBox/WowOpenBox/wiki/Questions-&-R%C3%A9ponses-(Fran%C3%A7ais))
+
 ### Why WowOpenBox?
 
 Blizzard changed the rules to eliminate bad actors in mutiboxing making it hard to play my hobby (while leaving bots and farmers rampant!). I used to use ISBoxer (though not what I considered the automation features like timers or doing more than one action per key press unlike most "pro" setup) but with the new rules I decided enough is enough and we need the best possible software to be open and that some competition can only make the space better.
