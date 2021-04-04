@@ -1,4 +1,4 @@
-# Foire aux Questions (et leur réponses!)
+# Foire aux Questions (et leurs réponses!)
 
 ### Pourquoi WowOpenBox?
 
