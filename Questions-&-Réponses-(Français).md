@@ -26,7 +26,7 @@ Notez que votre comportement individuel (perturber ou abuser du jeu) peut vous f
 
 ### Les addons WoW comme `followme`, etc. sont t ils contre les règles? Puis-je être banni parce que j'utilise des addons Wow?
 
-Des addons tels que https://github.com/mooreatv/MAMA-multiboxing utilisent l'API sandbox LUA fournie par le jeu et ne peuvent donc faire que ce que cette API permet. Si Blizzard n'aime pas certaines fonctionnalités, ils se débarrassent généralement de la fonctionnalité (la protègent) et n'interdisent pas les joueurs.
+Des addons tels que https://github.com/mooreatv/MAMA-multiboxing utilisent l'API sandbox LUA fournie par le jeu et ne peuvent donc faire que ce que cette API permet. Si Blizzard n'aime pas certaines fonctionnalités, ils se débarrassent généralement de la fonctionnalité (la protègent) et ne bannissent pas les joueurs.
 
 Notez que votre comportement individuel (perturber ou abuser du jeu) peut vous faire bannir, ne vous cachez pas derrière des addons.
 
