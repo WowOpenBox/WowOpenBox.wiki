@@ -1,6 +1,6 @@
 | Feature | [WowOpenBox](https://wowopenbox.org/) [OpenMultiBoxing](https://openmultiboxing.org) | Joe MultiBoxer (jmb) | Wow Switcher | FancyZones | Hardware Boxing | ISBoxer |
 | ------- | ---------- | ---------------------| -------------| -----------|-----------------| --------|
-| Allowed by Blizzard  |  ✅ Verifiable (but see [#134](https://github.com/WowOpenBox/WowOpenBox/issues/134)) | Possibly but already crossing lines with input hooks | Possibly | ✅ probably (microsoft)| Unknown | ❌ banned! |
+| Allowed by Blizzard  |  ✅ Verifiable (but see [#134](https://github.com/WowOpenBox/WowOpenBox/issues/134)) | Possibly but already crossing lines with input hooks, injection, 3d control etc...| Possibly | ✅ probably (microsoft)| Unknown | ❌ banned! |
 | Specifically tuned for World of Warcraft |  ✅ Yes | Mostly |  ✅ Yes | ❌ | ❌ | Yes|
 | Windows 10 |  ✅ Yes | ✅ Yes |  ✅ Yes | ✅ Yes | ✅ Yes | ✅ Yes |
 | Runs as normal app| ✅ Yes| ❌ No, requires admin (danger!) | ? | ✅ Yes | ✅ Yes| ❌ No
