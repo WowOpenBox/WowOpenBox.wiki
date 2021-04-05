@@ -8,7 +8,7 @@ Blizzard a changé les règles pour éliminer les mauvais acteurs du mutiboxing,
 
 WOB est plus sûr car il ne nécessite pas d'être exécuté en tant qu'administrateur, ne lance pas les jeux, n'intercepte pas leur sortie 3D, n'a pas de hook d'entrée souris/clavier, ne contacte pas de serveur de licence, n'est pas lié à innerspace, ne vous force pas a taper votre mot de passe de jeu pendant qu'il regarde.
 
-La chaîne Keyboard-> OS-> Game-> OS-> Display n'est en aucun cas touchée par WOB / OMB, vos touches vont directement au jeu, la 3D va directement à votre écran; Contrairement à la concurrence, WOB n'intercepte ni ne manipule jamais quoi que ce soit destiné au jeu - il positionne simplement les fenêtres et vous permet de sélectionner celle qui reçoit l'entrée clavier.
+La chaîne Clavier -> OS-> Jeux -> OS-> Ecran n'est en aucun cas touchée par WOB / OMB, vos touches vont directement au jeu, la 3D va directement à votre écran; Contrairement à la concurrence, WOB n'intercepte ni ne manipule jamais quoi que ce soit destiné au jeu - il positionne simplement les fenêtres et vous permet de sélectionner celle qui reçoit l'entrée clavier.
 
 ### Le multiboxing est-il bannable / reportable dans World of Warcraft?
 
