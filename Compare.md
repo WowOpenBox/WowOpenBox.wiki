@@ -14,6 +14,6 @@
 | Community input on features | ✅ | ? | ? | Not wow specific | n/a | ❌ |
 | Updated| Weekly | Alpha quality without a single update in 4 months so far | ? | n/a |  n/a | isboxer2 'soon' for 2+ years |
 | Programming/extensibility language | Tcl/Tk open source standard| Proprietary invented/need to learn | ❌| C++ | n/a | ❌ |
-| Paid "support" and long winded videos ;-) | ❌ |  probably coming soon  | ❌ | no | n/a|  ✅|
+| Paid "support" and long winded videos ;-) | ❌ |  not even  | ❌ | no | n/a|  ✅|
 
 See also https://github.com/Furyswipesvg/Furyswipes_5mmb_Shadowlands for another free, opensource and Tcl based alternative, I believe it actually got updated before Wow switcher and WOB but I wasn't aware of it until recently. It doesn't have the GUI (like Windows Layout) WOB has but does have in game macros, round robin, and tries to get you up and running with multiboxing fast!
