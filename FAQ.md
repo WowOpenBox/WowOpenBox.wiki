@@ -125,7 +125,7 @@ etc for 12, 13... as you see fit
 
 ### What is that RR direct keys field?
 
-See the release notes for [v4.6.3](https://github.com/WowOpenBox/WowOpenBox/releases/tag/v4.6.3) where it is explained in some details. If you still need help, ask on discord.
+See the [release notes for v4.6.3](https://github.com/WowOpenBox/WowOpenBox/releases/tag/v4.6.3) where it is explained in some details. If you still need help, ask on discord.
 
 ### My games are lagging
 
