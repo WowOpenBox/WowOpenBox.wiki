@@ -123,6 +123,10 @@ By default WOB only puts sample hotkeys using F1-F10 for focus and swap of indiv
 etc for 12, 13... as you see fit
 (note that the settings are sorted alphabetically so settings for window 10 is between 1 and 2, not after hk9 as you might expect when searching in the file)
 
+### What is that RR direct keys field?
+
+See the release notes for [v4.6.3](https://github.com/WowOpenBox/WowOpenBox/releases/tag/v4.6.3) where it is explained in some details. If you still need help, ask on discord.
+
 ### My games are lagging
 
 Make sure you check and set a maximum FPS for each of your game windows (if you are playing Wow, best to launch a single wow, make all the settings and exit so it saves to `config.wtf` that will then be used by all your windows)
