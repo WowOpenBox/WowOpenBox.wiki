@@ -16,6 +16,8 @@ WOB is safer because it doesn’t require running as admin, doesn’t launch the
 
 The chain  Keyboard->OS->Game->OS->Display is never touched in any way by WOB/OMB, your keys go directly to the game, the game 3d goes directly to your screen; Unlike the competition, WOB never intercepts or manipulate anything meant for the Game - it just positions Windows and let you select which gets the input.
 
+Also everyone and anyone can check the source code of WOB while no one can't see what's inside JMB.
+
 ### Is Multiboxing bannable/reportable in World of Warcraft?
 
 **No** it is not. Source: https://us.battle.net/support/en/article/24258
