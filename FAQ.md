@@ -139,6 +139,10 @@ Make sure while testing you have `Ctrl-R` on all windows to see in game FPS.
 
 ![](https://user-images.githubusercontent.com/46745059/109690460-38bb0680-7b3b-11eb-8f96-31a4dea1fe70.png)
 
+### My game allows broadcasting, do you have a solution?
+
+Yes, see the sister project [https://github.com/OpenMultiBoxing/OpenMultiBoxing#openmultiboxing] and the release tab/notes.
+
 ### Are there videos?
 
 Yes: 
