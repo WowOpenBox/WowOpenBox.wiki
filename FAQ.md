@@ -26,6 +26,10 @@ Also everyone and anyone can check the source code of WOB while no one can't see
 
 *Yes* Blizzard said you can't use software broadcasting anymore (send actions to more than 1 wow at a time)
 
+### Didn't something change again in May 2021?
+
+Yes, blizzard added that any "streamlining" might not be allowed. In abondance of caution we recommended people do not use the Round Robin option anymore (a separate binary). Unfortunately while that was fine for 4 years it seems that RR exe was briefly (incorrectly?) flagged - it's been entirely removed since and if you still have an old release, please delete it.
+
 ### Is Wow Open Box compliant with the new rules?
 
 Yes, that is the exact goal, to have something verifiably compliant. WOB doesn't send anything to the game, it just helps windows and focus management and let you swap windows/change focus/set mouse follow focus mode, and all the cool features....
