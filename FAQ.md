@@ -26,9 +26,9 @@ Also everyone and anyone can check the source code of WOB while no one can't see
 
 *Yes* Blizzard said you can't use software broadcasting anymore (send actions to more than 1 wow at a time)
 
-### Didn't something change again in May 2021?
+### Didn't something change again in May 2021, then some more in July 2025?
 
-Yes, blizzard added that any "streamlining" might not be allowed. In abondance of caution we recommended people do not use the Round Robin option anymore (a separate binary). Unfortunately while that was fine for 4 years it seems that RR exe was briefly (incorrectly?) flagged - it's been entirely removed since and if you still have an old release, please delete it.
+Yes, blizzard added that any "streamlining" might not be allowed. In abundance of caution we recommended people do not use the Round Robin option anymore (a then separate binary). Unfortunately while that was fine for 4 years it seems that RR exe was briefly (incorrectly?) flagged - it's been entirely removed since and if you still have an old release, please delete it (as the warning say when you launch the old releases now).
 
 ### Is Wow Open Box compliant with the new rules?
 
@@ -105,7 +105,7 @@ is to swap the window #3 to the main area (window 1 initial position). Change to
 
 So for instance on a French keyboard, you can't use `Ctrl-Shift-&` (the top left key) you have to use the key code instead so `Ctrl-Shift-0x31`
 
-Check first if the [key has a name below](https://github.com/WowOpenBox/WowOpenBox/wiki/FAQ#what-special-key-names-can-i-use-in-the-round-robin-key-list) and use that, otherwise you can get key codes on https://docs.microsoft.com/en-us/windows/win32/inputdev/virtual-key-codes
+Check first if the [key has a name below](https://github.com/WowOpenBox/WowOpenBox/wiki/FAQ#what-special-key-names-can-i-use-in-the-key-list) and use that, otherwise you can get key codes on https://docs.microsoft.com/en-us/windows/win32/inputdev/virtual-key-codes
 
 As time permits we'll try to add a UI for setting the hotkeys by simply pressing them (contributions welcome!).
 
@@ -113,7 +113,9 @@ As time permits we'll try to add a UI for setting the hotkeys by simply pressing
 
 Check you don't have programs running that registered the hotkey, for instance AMD/ATI Radeon Software is know to take very basic hotkeys like `Ctrl-Shift-C` that WOB/OMB uses by default, you can turn that off in its settings.
 
-### What special key names can I use in the Round Robin key list?
+### What special key names can I use in the key list?
+
+For hotkey keybinds (and was also for the now removed RR but keeping it for the OpenMultiBoxing list that points here still):
 
 In addition to any single character, you can enter one of:
 
@@ -129,7 +131,7 @@ By default WOB only puts sample hotkeys using F1-F10 for focus and swap of indiv
 etc for 12, 13... as you see fit
 (note that the settings are sorted alphabetically so settings for window 10 is between 1 and 2, not after hk9 as you might expect when searching in the file)
 
-### What is that RR direct keys field?
+### What was that RR direct keys field?
 
 See the [release notes for v4.6.3](https://github.com/WowOpenBox/WowOpenBox/releases/tag/v4.6.3) where it is explained in some details. If you still need help, ask on discord.
 
@@ -146,7 +148,7 @@ Make sure while testing you have `Ctrl-R` on all windows to see in game FPS.
 ### My game allows broadcasting, do you have a solution?
 
 Yes, see the sister project https://github.com/OpenMultiBoxing/OpenMultiBoxing#openmultiboxing
-(Recently full key broadcasting support, replacing Round Robin there, was added in OMB 7, as well as left and right click broadcasting)
+(Full key broadcasting support as well as left and right click broadcasting)
 
 ### Are there videos?
 
