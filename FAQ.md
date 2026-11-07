@@ -91,23 +91,15 @@ Make sure this box is checked:
 
 ### I want to change a hotkey or remove one completely
 
-That's the one thing that there isn't yet a UI for and also may require to exit and restart WOB after editing the settings (but you can exit WOB at anytime and it just resumes where you left of, never a need to restart the games).
-
-Click `Edit Settings` and search for the `hk,...` entries
-
-For instance the line that says
-```
-	hk3,swap	Ctrl-Shift-F3
-```
-is to swap the window #3 to the main area (window 1 initial position). Change to anything you like. Use `""` (empty string) to disable the hotkey entirely.
+There is now a UI in the File menu to edit Hokeys! use it!
 
 ### The hotkey doesn't work. I have an international keyboard
+
+Codes should be handled automatically when using the Hotkeys UI panel. So this is moot but just in case:
 
 So for instance on a French keyboard, you can't use `Ctrl-Shift-&` (the top left key) you have to use the key code instead so `Ctrl-Shift-0x31`
 
 Check first if the [key has a name below](https://github.com/WowOpenBox/WowOpenBox/wiki/FAQ#what-special-key-names-can-i-use-in-the-key-list) and use that, otherwise you can get key codes on https://docs.microsoft.com/en-us/windows/win32/inputdev/virtual-key-codes
-
-As time permits we'll try to add a UI for setting the hotkeys by simply pressing them (contributions welcome!).
 
 ### I get an error that the hotkey is already taken
 
