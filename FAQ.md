@@ -4,7 +4,7 @@
 
 ### Why WowOpenBox?
 
-Blizzard changed the rules to eliminate bad actors in mutiboxing making it hard to play my hobby (while leaving bots and farmers rampant!). I used to use ISBoxer (though not what I considered the automation features like timers or doing more than one action per key press unlike most "pro" setup) but with the new rules I decided enough is enough and we need the best possible software to be open and that some competition can only make the space better.
+Blizzard changed the rules to eliminate bad actors in multiboxing making it hard to play my hobby (while leaving bots and farmers rampant!). I used to use ISBoxer (though not what I considered the automation features like timers or doing more than one action per key press unlike most "pro" setup) but with the new rules I decided enough is enough and we need the best possible software to be open and that some competition can only make the space better.
 
 ### Compare WowOpenBox with other solution
 
@@ -16,7 +16,7 @@ WOB is safer because it doesn’t require running as admin, doesn’t launch the
 
 The chain  Keyboard->OS->Game->OS->Display is never touched in any way by WOB/OMB, your keys go directly to the game, the game 3d goes directly to your screen; Unlike the competition, WOB never intercepts or manipulate anything meant for the Game - it just positions Windows and let you select which gets the input.
 
-Also everyone and anyone can check the source code of WOB while no one can't see what's inside JMB.
+Also everyone and anyone can check the source code of WOB while no one can see what's inside JMB.
 
 ### Is Multiboxing bannable/reportable in World of Warcraft?
 
@@ -69,7 +69,7 @@ Or you can be in windowed mode but the size shown must be the right one (shown i
 
 Yes, click "Overlay Config" for a UI to configure these settings (since [Release 1.15.3](https://github.com/WowOpenBox/WowOpenBox/releases/tag/1.15.3))
 
-### My accounts are on multiple battle.net, how am I suppose to launch my WoW windows?
+### My accounts are on multiple battle.net, how am I supposed to launch my WoW windows?
 
 You can have multiple bnet apps open, and launch from any number, without having to retype your password, then capture the windows with WOB
 
@@ -81,7 +81,7 @@ make sure that last checkbox ^ is checked so you can have more than 1 open at a 
 
 Download https://github.com/WowOpenBox/WowOpenBox/blob/main/launchwow.bat and edit for your number of windows, wow path, classic vs retail etc (you can make multiple copies for different setup)
 
-Then double-click to launch and use and hold the WOB Capture hotkey to place all you windows at once: `Ctrl-Shift-C` by default
+Then double-click to launch and use and hold the WOB Capture hotkey to place all your windows at once: `Ctrl-Shift-C` by default
 
 The first time this will copy your WTF\Config.wtf into Config-WOB1.wtf, Config-WOB2.wtf... so you can save individual settings per window (including save account email and license id).
 
@@ -91,7 +91,7 @@ Make sure this box is checked:
 
 ### I want to change a hotkey or remove one completely
 
-There is now a UI in the File menu to edit Hokeys! use it!
+There is now a UI in the File menu to edit Hotkeys! use it!
 
 ### The hotkey doesn't work. I have an international keyboard
 
@@ -103,7 +103,7 @@ Check first if the [key has a name below](https://github.com/WowOpenBox/WowOpenB
 
 ### I get an error that the hotkey is already taken
 
-Check you don't have programs running that registered the hotkey, for instance AMD/ATI Radeon Software is know to take very basic hotkeys like `Ctrl-Shift-C` that WOB/OMB uses by default, you can turn that off in its settings.
+Check you don't have programs running that registered the hotkey, for instance AMD/ATI Radeon Software is known to take very basic hotkeys like `Ctrl-Shift-C` that WOB/OMB uses by default, you can turn that off in its settings.
 
 ### What special key names can I use in the key list?
 
